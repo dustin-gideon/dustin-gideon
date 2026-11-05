@@ -1,4 +1,4 @@
-<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22dustin-gideon%22%2C%22name%22%3A%22Dustin%20Gideon%22%2C%22email%22%3A%22dustin.gideon%40hotmail.com%22%2C%22linkedin%22%3A%22https%3A%2F%2Fwww.linkedin.com%2Fin%2Fdustin-gideon%2F%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22Working%20towards%20a%20career%20in%20IT%20with%20a%20focus%20in%20AI.%22%2C%22themeIdx%22%3A1%2C%22skills%22%3A%5B%22PC%20Assembly%22%2C%22Computer%20Hardware%22%2C%22Troubleshooting%22%2C%22Python%22%2C%22Git%22%2C%22Microsoft%20365%22%5D%2C%22headlines%22%3A%5B%22IT%20Student%22%2C%22Military%20Veteran%22%5D%2C%22customHeadlines%22%3A%5B%22IT%20Student%22%2C%22Military%20Veteran%22%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22GitHub%22%2C%22desc%22%3A%22Established%20a%20central%20GitHub%20repository%20to%20showcase%20personal%20projects%2C%20version-controlled%20codebases%2C%20and%20ongoing%20technical%20development.%22%2C%22link%22%3A%22https%3A%2F%2Fgithub.com%2F%22%2C%22status%22%3A%22complete%22%7D%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22dustin-gideon%22%2C%22name%22%3A%22Dustin%20Gideon%22%2C%22email%22%3A%22dustin.gideon%40hotmail.com%22%2C%22linkedin%22%3A%22https%3A%2F%2Fwww.linkedin.com%2Fin%2Fdustin-gideon%2F%22%2C%22resume%22%3A%22https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1IKHUlu7x3PBiuU_E5AM65TQDMJRMi9w5%2Fedit%3Fusp%3Ddrive_link%26ouid%3D103044978902475340906%26rtpof%3Dtrue%26sd%3Dtrue%22%2C%22bio%22%3A%22Working%20towards%20a%20career%20in%20IT%20with%20a%20focus%20in%20AI.%22%2C%22themeIdx%22%3A1%2C%22skills%22%3A%5B%22PC%20Assembly%22%2C%22Computer%20Hardware%22%2C%22Troubleshooting%22%2C%22Python%22%2C%22Git%22%2C%22Microsoft%20365%22%5D%2C%22headlines%22%3A%5B%22IT%20Student%22%2C%22Military%20Veteran%22%5D%2C%22customHeadlines%22%3A%5B%22IT%20Student%22%2C%22Military%20Veteran%22%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%7B%22name%22%3A%22Foundational%20Skills%20for%20IT%20Professionals%22%2C%22issuer%22%3A%22MyComputerCareer%22%2C%22link%22%3A%22https%3A%2F%2Fgithub.com%2Fdustin-gideon%2Fmycc-certificates%2Fblob%2Fmain%2FNet%2520I%2520CoC%252011.2026%2520100.pdf%22%2C%22badge%22%3A%22%22%7D%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22GitHub%22%2C%22desc%22%3A%22Established%20a%20central%20GitHub%20repository%20to%20showcase%20personal%20projects%2C%20version-controlled%20codebases%2C%20and%20ongoing%20technical%20development.%22%2C%22link%22%3A%22https%3A%2F%2Fgithub.com%2F%22%2C%22status%22%3A%22complete%22%7D%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 *IT Student*
 
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dustin-gideon/) [![GITHUB](https://img.shields.io/badge/GITHUB-%40dustin-gideon-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dustin-gideon) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dustin.gideon@hotmail.com)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dustin-gideon/) [![GITHUB](https://img.shields.io/badge/GITHUB-%40dustin-gideon-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dustin-gideon) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dustin.gideon@hotmail.com) [![RESUME](https://img.shields.io/badge/RESUME-VIEW-2da44e?style=for-the-badge&logo=googledrive&logoColor=white)](https://docs.google.com/document/d/1IKHUlu7x3PBiuU_E5AM65TQDMJRMi9w5/edit?usp=drive_link&ouid=103044978902475340906&rtpof=true&sd=true)
 
 </div>
 
@@ -29,6 +29,14 @@ Working towards a career in IT with a focus in AI.
 💻 Programming Languages & Tools: ![Python](https://img.shields.io/badge/Python-2da44e?style=flat-square) ![Git](https://img.shields.io/badge/Git-2da44e?style=flat-square)
 
 ☁️ Cloud & DevOps: ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-2da44e?style=flat-square)
+
+---
+
+## 🏆 Certifications & Digital Badges
+
+| Certification | Issuer | Verify | Badge |
+|---|---|---|---|
+| Foundational Skills for IT Professionals | MyComputerCareer | [Verify](https://github.com/dustin-gideon/mycc-certificates/blob/main/Net%20I%20CoC%2011.2026%20100.pdf) | — |
 
 ---
 
