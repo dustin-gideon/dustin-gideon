@@ -8,7 +8,7 @@
 
 **Dustin Gideon**
 
-*IT Student*
+*IT Student · Military Veteran*
 
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dustin-gideon/) [![GITHUB](https://img.shields.io/badge/GITHUB-%40dustin-gideon-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dustin-gideon) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dustin.gideon@hotmail.com) [![RESUME](https://img.shields.io/badge/RESUME-VIEW-2da44e?style=for-the-badge&logo=googledrive&logoColor=white)](https://docs.google.com/document/d/1IKHUlu7x3PBiuU_E5AM65TQDMJRMi9w5/edit?usp=drive_link&ouid=103044978902475340906&rtpof=true&sd=true)
 
@@ -18,7 +18,7 @@
 
 ## Professional Summary
 
-Working towards a career in IT with a focus in AI.
+U.S. military veteran working towards a career in IT operations, cloud administration, and automation with a focus in AI. Experienced in hands on troubleshooting and building cross platform Python and PowerShell automation scripts across Linux and Windows environments.
 
 ---
 
@@ -26,9 +26,20 @@ Working towards a career in IT with a focus in AI.
 
 🖥️ Tech Essentials: ![Computer Hardware](https://img.shields.io/badge/Computer%20Hardware-2da44e?style=flat-square) ![PC Assembly](https://img.shields.io/badge/PC%20Assembly-2da44e?style=flat-square) ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-2da44e?style=flat-square)
 
-💻 Programming Languages & Tools: ![Python](https://img.shields.io/badge/Python-2da44e?style=flat-square) ![Git](https://img.shields.io/badge/Git-2da44e?style=flat-square)
+💻 Programming Languages & Tools: ![Python](https://img.shields.io/badge/Python-2da44e?style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-2da44e?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST%20APIs-2da44e?style=flat-square) ![Git](https://img.shields.io/badge/Git-2da44e?style=flat-square)
 
-☁️ Cloud & DevOps: ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-2da44e?style=flat-square)
+☁️ Cloud & DevOps: ![Linux](https://img.shields.io/badge/Linux-2da44e?style=flat-square) ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-2da44e?style=flat-square) ![Task Automation](https://img.shields.io/badge/Task%20Automation-2da44e?style=flat-square)
+
+---
+
+## 🚀 Featured Projects
+
+### [Snow Tracker — Cross-Platform NWS Weather Monitor](https://github.com/dustin-gideon/snow-tracker)
+An automated weather and snowfall alert tool built in both **Python** (Linux) and **PowerShell** (Windows) to monitor mountain conditions without manual checks.
+
+- **API & Data Parsing:** Queries live National Weather Service (`api.weather.gov`) JSON endpoints, converts metric values into inches and Fahrenheit, and filters for 6+ inches of snow staying at or below freezing.
+- **Hands-Free Scheduling:** Runs twice daily in the background via `cron` on Linux Mint and **Task Scheduler** on Windows, writing output to local logs and supporting a test flag (`--test` / `-Test`) for end to end verification.
+- **Credential Security:** Sends push alerts to mobile via Discord webhooks while keeping private URLs out of GitHub using `.env` files, `chmod 600` permissions, and `.gitignore`.
 
 ---
 
