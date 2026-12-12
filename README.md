@@ -48,8 +48,7 @@ An automated weather and snowfall alert tool built in both **Python** (Linux) an
 | Certification | Issuer | Verify | Badge |
 |---|---|---|---|
 | Foundational Skills for IT Professionals | MyComputerCareer | [Verify](https://github.com/dustin-gideon/mycc-certificates/blob/main/Net%20I%20CoC%2011.2026%20100.pdf) | — |
-
----
+| Azure AI Fundamentals | Microsoft | [Verify](https://github.com/dustin-gideon/microsoft-certifications/blob/main/AI-901%20Azure%20AI%20Fundamentals.pdf) | — |
 
 ## Course Portfolio
 
@@ -102,5 +101,5 @@ An automated weather and snowfall alert tool built in both **Python** (Linux) an
 ---
 
 <div align="center">
-<sub>Built with the <a href="https://mycceducation.azurewebsites.net">MyComputer Career Digital Portfolio Builder</a> · ITSA Program</sub>
+<sub>Built with skills learned from MyComputer Career</a> · ITSA Program</sub>
 </div>
